@@ -1,6 +1,6 @@
-## The 35 Canonical Games
+# The 35 Canonical Games
 
-### Fantasy
+## Fantasy
 
 | Name         | Code   | Release | Serial | Compiler Input | Infos | Warnings | Errors |
 |:------------ |:------:|:-------:|:------:|:-------------- |:-----:|:--------:|:------:|
