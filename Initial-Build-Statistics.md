@@ -1,6 +1,4 @@
-## Initial Build Statistics
-
-### The 35 Canonical Games
+## The 35 Canonical Games
 
 | Name               | Release | Serial | Compiler Input | Infos | Warnings | Errors |
 |:------------------ |:-------:|:------:|:-------------- |:-----:|:--------:|:------:|
