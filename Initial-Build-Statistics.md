@@ -4,16 +4,16 @@
 |:------------------ |:-------:|:------:|:-------------- |:-----:|:--------:|:------:|
 | [[Zork I]]         |     119 | 880429 | zork1.zil      |    26 |        2 |      0 |
 | [[Zork II]]        |      63 | 860811 | zork2.zil      |    26 |        0 |      1 |
-| Deadline           |      28 | 850129 | deadline.zil   |    37 |        0 |      1 |
+| [[Deadline]]       |      28 | 850129 | deadline.zil   |    37 |        0 |      1 |
 | [[Zork III]]       |      25 | 860811 | zork3.zil      |    26 |        0 |      0 |
-| Starcross          |      18 | 830114 | starcross.zil  |    27 |        1 |      1 |
-| Suspended          |       8 | 850521 | suspended.zil  |     1 |        0 |      4 |
-| The Witness        |      23 | 840925 | witness.zil    |     2 |        0 |      1 |
-| Planetfall         |      39 | 880501 | planetfall.zil |     1 |        0 |      1 |
-| Enchanter          |      29 | 860820 | z4.zil         |    19 |        1 |      0 |
-| Infidel            |      22 | 840522 | infidel.zil    |     1 |        0 |      1 |
-| Sorcerer           |      18 | 860904 | sorcerer.zil   |    25 |        1 |      1 |
-| Seastalker         |      18 | 850919 | j1.zil         |    36 |        0 |      2 |
+| [[Starcross]]      |      18 | 830114 | starcross.zil  |    27 |        1 |      1 |
+| [[Suspended]]      |       8 | 850521 | suspended.zil  |     1 |        0 |      4 |
+| [[The Witness]]    |      23 | 840925 | witness.zil    |     2 |        0 |      1 |
+| [[Planetfall]]     |      39 | 880501 | planetfall.zil |     1 |        0 |      1 |
+| [[Enchanter]]      |      29 | 860820 | z4.zil         |    19 |        1 |      0 |
+| [[Infidel]]        |      22 | 840522 | infidel.zil    |     1 |        0 |      1 |
+| [[Sorcerer]]       |      18 | 860904 | sorcerer.zil   |    25 |        1 |      1 |
+| [[Seastalker]]     |      18 | 850919 | j1.zil         |    36 |        0 |      2 |
 | Cutthroats         |      25 | 840917 | toa.zil        |     0 |        0 |      1 |
 | HHGG               |      60 | 861002 | s4.zil         |    30 |        0 |      0 |
 | Suspect            |      18 | 850222 | m3.zil         |     0 |        0 |      2 |
