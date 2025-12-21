@@ -1,3 +1,4 @@
+## Initial Build Log
 ```
 ZILF 1.1 built 17/12/2025 01:59:07
 Renovated ZORK I: The Great Underground Empire
