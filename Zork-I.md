@@ -14,3 +14,6 @@ Measuring..
 Assembling
 Wrote 84080 bytes to zork1.z3
 ```
+## Warnings
+### 1DUNGEON.zil:1011
+### 1DUNGEON.zil:1073
