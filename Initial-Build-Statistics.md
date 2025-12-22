@@ -46,4 +46,4 @@
 | [[Leather Goddesses of Phobos (Solid Gold)]]          |      59 | 860730 | x1.zil         |     8 |        0 |      1 |
 | [[Planetfall (Solid Gold)]]                           |      39 | 880501 | planetfall.zil |     1 |        0 |      1 |
 | [[Wishbringer (Solid Gold)]]                          |      69 | 850920 | j2.zil         |    27 |        0 |      0 |
-| [[Zork I (Solid Gold)]]                               |     119 | 880429 | zork1.zil      |    26 |        2 |      0 |
+| [[Zork I (Solid Gold)]]                               |      52 | 871125 | zork1.zil      |    27 |        2 |      0 |
